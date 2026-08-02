@@ -1,0 +1,143 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "Manasa",
+      "email": "manasa@gmail.com",
+      "password": "jessy1234",
+      "id": "rrXkNlqyInA"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "1",
+      "name": "Priya Reddy",
+      "email": "priya.reddy@gmail.com",
+      "phone": "9123456789",
+      "position": "Backend Developer",
+      "experience": "3 Years",
+      "location": "Hyderabad",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "Docker"
+      ],
+      "education": "B.Tech IT",
+      "company": "TCS",
+      "expectedSalary": 1100000,
+      "currentSalary": 850000,
+      "noticePeriod": "60 Days",
+      "status": "Applied",
+      "interviewDate": "",
+      "rating": 4.5,
+      "resume": "priya_resume.pdf",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSAOHszJmGuqqNHIxiW65wV5PNqFiP_gwFwd7w7rYQw&s=10",
+      "summary": "Backend engineer with expertise in Java and Spring Boot.",
+      "github": "https://github.com/priyareddy",
+      "linkedin": "https://linkedin.com/in/priyareddy",
+      "preferredLocation": "Bangalore",
+      "availableForRemote": true,
+      "favorite": false
+    },
+    {
+      "id": "2",
+      "name": "Arjun Kumar",
+      "email": "arjun.kumar@gmail.com",
+      "phone": "9988776655",
+      "position": "Full Stack Developer",
+      "experience": "4 Years",
+      "location": "Chennai",
+      "skills": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "education": "MCA",
+      "company": "Accenture",
+      "expectedSalary": 1400000,
+      "currentSalary": 1150000,
+      "noticePeriod": "45 Days",
+      "status": "Technical Round",
+      "interviewDate": "2026-08-08",
+      "rating": 4.9,
+      "resume": "arjun_resume.pdf",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQFgBAD8PbtilD1hJqN2_TljK0Mz0zmFXXsEHaV7kfww&s",
+      "summary": "Experienced MERN stack developer passionate about scalable web applications.",
+      "github": "https://github.com/arjunkumar",
+      "linkedin": "https://linkedin.com/in/arjunkumar",
+      "preferredLocation": "Remote",
+      "availableForRemote": true,
+      "favorite": true
+    },
+    {
+      "id": "3",
+      "name": "Sneha Patel",
+      "email": "sneha.patel@gmail.com",
+      "phone": "9871234567",
+      "position": "UI/UX Designer",
+      "experience": "2 Years",
+      "location": "Pune",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "Photoshop",
+        "Illustrator"
+      ],
+      "education": "B.Des",
+      "company": "Cognizant",
+      "expectedSalary": 800000,
+      "currentSalary": 650000,
+      "noticePeriod": "30 Days",
+      "status": "HR Round",
+      "interviewDate": "2026-08-10",
+      "rating": 4.7,
+      "resume": "sneha_resume.pdf",
+      "profileImage": "https://media.istockphoto.com/id/2208637349/photo/smiling-latin-hispanic-female-marketing-manager-professional-it-specialist-working-browsing.jpg?s=612x612&w=0&k=20&c=tbfdAk5rs5CZ9NSCXvsDJaGCxoP95BYfNc0xXdJanHQ=",
+      "summary": "Creative UI/UX designer focused on user-centric digital experiences.",
+      "github": "",
+      "linkedin": "https://linkedin.com/in/snehapatel",
+      "preferredLocation": "Mumbai",
+      "availableForRemote": false,
+      "favorite": false
+    },
+    {
+      "id": "4",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@gmail.com",
+      "phone": "9012345678",
+      "position": "DevOps Engineer",
+      "experience": "5 Years",
+      "location": "Noida",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Terraform"
+      ],
+      "education": "B.Tech CSE",
+      "company": "Wipro",
+      "expectedSalary": 1800000,
+      "currentSalary": 1500000,
+      "noticePeriod": "90 Days",
+      "status": "Selected",
+      "interviewDate": "",
+      "rating": 5,
+      "resume": "vikram_resume.pdf",
+      "profileImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa1Vc4sF_RFs0wBMjb2zcCPtBEiVSJ7nRPzSu7omUmRg&s=10",
+      "summary": "DevOps engineer experienced in cloud infrastructure and CI/CD automation.",
+      "github": "https://github.com/vikramsingh",
+      "linkedin": "https://linkedin.com/in/vikramsingh",
+      "preferredLocation": "Bangalore",
+      "availableForRemote": true,
+      "favorite": true
+    }
+  ]
+}
